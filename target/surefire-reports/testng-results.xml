@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-17T18:22:15 EST" name="TestSuite" finished-at="2026-12-17T18:23:18 EST" duration-ms="63068">
+    <groups>
+      <group name="regression">
+        <method signature="TC1_Registration.testUserResgistration()[pri:0, instance:testcases.TC1_Registration@75390459]" name="testUserResgistration" class="testcases.TC1_Registration"/>
+        <method signature="TC1_Registration.testUserResgistration()[pri:0, instance:testcases.TC1_Registration@5974109]" name="testUserResgistration" class="testcases.TC1_Registration"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="TC_2Login.testLoginWithValidCredentials()[pri:0, instance:testcases.TC_2Login@6cfcd46d]" name="testLoginWithValidCredentials" class="testcases.TC_2Login"/>
+        <method signature="TC_2Login.testLoginWithValidCredentials()[pri:0, instance:testcases.TC_2Login@27305e6]" name="testLoginWithValidCredentials" class="testcases.TC_2Login"/>
+      </group> <!-- sanity -->
+      <group name="master">
+        <method signature="TC1_Registration.testUserResgistration()[pri:0, instance:testcases.TC1_Registration@75390459]" name="testUserResgistration" class="testcases.TC1_Registration"/>
+        <method signature="TC_2Login.testLoginWithValidCredentials()[pri:0, instance:testcases.TC_2Login@6cfcd46d]" name="testLoginWithValidCredentials" class="testcases.TC_2Login"/>
+        <method signature="TC1_Registration.testUserResgistration()[pri:0, instance:testcases.TC1_Registration@5974109]" name="testUserResgistration" class="testcases.TC1_Registration"/>
+        <method signature="TC_2Login.testLoginWithValidCredentials()[pri:0, instance:testcases.TC_2Login@27305e6]" name="testLoginWithValidCredentials" class="testcases.TC_2Login"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2026-12-17T18:22:15 EST" name="windows-chrome" finished-at="2026-12-17T18:22:52 EST" duration-ms="37115">
+      <class name="testcases.TC1_Registration">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testcases.TC1_Registration@75390459]" started-at="2026-12-17T18:22:15 EST" name="setUp" finished-at="2026-12-17T18:22:22 EST" duration-ms="6800" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUserResgistration()[pri:0, instance:testcases.TC1_Registration@75390459]" started-at="2026-12-17T18:22:22 EST" name="testUserResgistration" finished-at="2026-12-17T18:22:39 EST" duration-ms="16381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserResgistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.TC1_Registration@75390459]" started-at="2026-12-17T18:22:39 EST" name="tearDown" finished-at="2026-12-17T18:22:41 EST" duration-ms="2254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.TC1_Registration -->
+      <class name="testcases.TC_2Login">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testcases.TC_2Login@6cfcd46d]" started-at="2026-12-17T18:22:41 EST" name="setUp" finished-at="2026-12-17T18:22:44 EST" duration-ms="3204" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithValidCredentials()[pri:0, instance:testcases.TC_2Login@6cfcd46d]" started-at="2026-12-17T18:22:44 EST" name="testLoginWithValidCredentials" finished-at="2026-12-17T18:22:51 EST" duration-ms="6467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.TC_2Login@6cfcd46d]" started-at="2026-12-17T18:22:51 EST" name="tearDown" finished-at="2026-12-17T18:22:52 EST" duration-ms="1126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.TC_2Login -->
+    </test> <!-- windows-chrome -->
+    <test started-at="2026-12-17T18:22:53 EST" name="windows-edge" finished-at="2026-12-17T18:23:18 EST" duration-ms="24797">
+      <class name="testcases.TC1_Registration">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testcases.TC1_Registration@5974109]" started-at="2026-12-17T18:22:53 EST" name="setUp" finished-at="2026-12-17T18:22:57 EST" duration-ms="3889" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUserResgistration()[pri:0, instance:testcases.TC1_Registration@5974109]" started-at="2026-12-17T18:22:57 EST" name="testUserResgistration" finished-at="2026-12-17T18:23:05 EST" duration-ms="8318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserResgistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.TC1_Registration@5974109]" started-at="2026-12-17T18:23:05 EST" name="tearDown" finished-at="2026-12-17T18:23:07 EST" duration-ms="1418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.TC1_Registration -->
+      <class name="testcases.TC_2Login">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testcases.TC_2Login@27305e6]" started-at="2026-12-17T18:23:07 EST" name="setUp" finished-at="2026-12-17T18:23:10 EST" duration-ms="3262" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithValidCredentials()[pri:0, instance:testcases.TC_2Login@27305e6]" started-at="2026-12-17T18:23:10 EST" name="testLoginWithValidCredentials" finished-at="2026-12-17T18:23:17 EST" duration-ms="6462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.TC_2Login@27305e6]" started-at="2026-12-17T18:23:17 EST" name="tearDown" finished-at="2026-12-17T18:23:18 EST" duration-ms="1379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.TC_2Login -->
+    </test> <!-- windows-edge -->
+  </suite> <!-- TestSuite -->
+</testng-results>

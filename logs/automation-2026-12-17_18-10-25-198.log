@@ -1,0 +1,88 @@
+2026-12-17 18:10:27.521 [main] INFO  TC1_Registration - ========== Starting Test Setup ==========
+2026-12-17 18:10:27.530 [main] INFO  TC1_Registration - Operating System: windows
+2026-12-17 18:10:27.531 [main] INFO  TC1_Registration - Browser: chrome
+2026-12-17 18:10:27.535 [main] INFO  TC1_Registration - Execution Environment: local
+2026-12-17 18:10:27.536 [main] INFO  TC1_Registration - Launching Chrome browser
+2026-12-17 18:10:40.617 [main] INFO  TC1_Registration - WebDriver initialized successfully: chrome
+2026-12-17 18:10:40.621 [main] INFO  TC1_Registration - ========== Setup Completed ==========
+2026-12-17 18:10:40.960 [main] INFO  TC1_Registration - Starting test: testUserRegistration
+2026-12-17 18:10:43.666 [main] INFO  TC1_Registration - Navigated to application URL: https://tutorialsninja.com/demo/
+2026-12-17 18:10:44.427 [main] INFO  TC1_Registration - Clicked on 'My Account' link
+2026-12-17 18:10:45.529 [main] INFO  TC1_Registration - Clicked on Register link, navigated to Registration page.
+2026-12-17 18:10:45.530 [main] INFO  TC1_Registration - Filling in registration details.
+2026-12-17 18:10:45.943 [main] INFO  TC1_Registration - First Name set successfully...
+2026-12-17 18:10:46.425 [main] INFO  TC1_Registration - Last Name set successfully...
+2026-12-17 18:10:46.641 [main] INFO  TC1_Registration - Email entered:HKuxvkqRvp@gmail.com
+2026-12-17 18:10:46.914 [main] INFO  TC1_Registration - Entered phone number:5423459314
+2026-12-17 18:10:47.337 [main] INFO  TC1_Registration - Entered password and confirmed password successfully.
+2026-12-17 18:10:47.571 [main] INFO  TC1_Registration - Agreed to Privacy Policy.
+2026-12-17 18:10:50.353 [main] INFO  TC1_Registration - Clicked 'Continue' to submit the registration form.
+2026-12-17 18:10:50.354 [main] INFO  TC1_Registration - Validating the confirmation message...
+2026-12-17 18:10:50.508 [main] INFO  TC1_Registration - Account registration successful. Confirmation message validated.
+2026-12-17 18:10:50.827 [main] INFO  TC1_Registration - ========== Starting Teardown ==========
+2026-12-17 18:10:52.323 [main] INFO  TC1_Registration - WebDriver closed successfully.
+2026-12-17 18:10:52.323 [main] INFO  TC1_Registration - WebDriver removed from ThreadLocal.
+2026-12-17 18:10:52.323 [main] INFO  TC1_Registration - ========== Teardown Completed ==========
+2026-12-17 18:10:52.330 [main] INFO  TC_2Login - ========== Starting Test Setup ==========
+2026-12-17 18:10:52.331 [main] INFO  TC_2Login - Operating System: windows
+2026-12-17 18:10:52.331 [main] INFO  TC_2Login - Browser: chrome
+2026-12-17 18:10:52.332 [main] INFO  TC_2Login - Execution Environment: local
+2026-12-17 18:10:52.334 [main] INFO  TC_2Login - Launching Chrome browser
+2026-12-17 18:10:57.124 [main] INFO  TC_2Login - WebDriver initialized successfully: chrome
+2026-12-17 18:10:57.124 [main] INFO  TC_2Login - ========== Setup Completed ==========
+2026-12-17 18:10:59.871 [main] INFO  TC_2Login - Navigated to application URL: https://tutorialsninja.com/demo/
+2026-12-17 18:11:00.446 [main] INFO  TC_2Login - Navigated to application URLhttps://tutorialsninja.com/demo/
+2026-12-17 18:11:01.441 [main] INFO  TC_2Login - Entering user login credentials...
+2026-12-17 18:11:02.078 [main] INFO  TC_2Login - Entered email: zubair_mirza_us2@yahoo.com
+2026-12-17 18:11:02.683 [main] INFO  TC_2Login - Entered password.
+2026-12-17 18:11:05.484 [main] INFO  TC_2Login - Clicked on the 'Login' button.
+2026-12-17 18:11:05.537 [main] INFO  TC_2Login - Verifying if the 'My Account' page is displayed...
+2026-12-17 18:11:05.640 [main] INFO  TC_2Login - Login successful. 'My Account' page is displayed.
+2026-12-17 18:11:05.691 [main] INFO  TC_2Login - ========== Starting Teardown ==========
+2026-12-17 18:11:06.790 [main] INFO  TC_2Login - WebDriver closed successfully.
+2026-12-17 18:11:06.790 [main] INFO  TC_2Login - WebDriver removed from ThreadLocal.
+2026-12-17 18:11:06.791 [main] INFO  TC_2Login - ========== Teardown Completed ==========
+2026-12-17 18:11:08.078 [main] INFO  TC1_Registration - ========== Starting Test Setup ==========
+2026-12-17 18:11:08.078 [main] INFO  TC1_Registration - Operating System: windows
+2026-12-17 18:11:08.078 [main] INFO  TC1_Registration - Browser: edge
+2026-12-17 18:11:08.080 [main] INFO  TC1_Registration - Execution Environment: local
+2026-12-17 18:11:08.081 [main] INFO  TC1_Registration - Launching Edge browser
+2026-12-17 18:11:13.975 [main] INFO  TC1_Registration - WebDriver initialized successfully: edge
+2026-12-17 18:11:13.975 [main] INFO  TC1_Registration - ========== Setup Completed ==========
+2026-12-17 18:11:14.000 [main] INFO  TC1_Registration - Starting test: testUserRegistration
+2026-12-17 18:11:16.540 [main] INFO  TC1_Registration - Navigated to application URL: https://tutorialsninja.com/demo/
+2026-12-17 18:11:17.195 [main] INFO  TC1_Registration - Clicked on 'My Account' link
+2026-12-17 18:11:18.740 [main] INFO  TC1_Registration - Clicked on Register link, navigated to Registration page.
+2026-12-17 18:11:18.741 [main] INFO  TC1_Registration - Filling in registration details.
+2026-12-17 18:11:19.238 [main] INFO  TC1_Registration - First Name set successfully...
+2026-12-17 18:11:19.629 [main] INFO  TC1_Registration - Last Name set successfully...
+2026-12-17 18:11:19.971 [main] INFO  TC1_Registration - Email entered:CNzvixfWdT@gmail.com
+2026-12-17 18:11:20.173 [main] INFO  TC1_Registration - Entered phone number:7113191887
+2026-12-17 18:11:21.424 [main] INFO  TC1_Registration - Entered password and confirmed password successfully.
+2026-12-17 18:11:21.606 [main] INFO  TC1_Registration - Agreed to Privacy Policy.
+2026-12-17 18:11:23.717 [main] INFO  TC1_Registration - Clicked 'Continue' to submit the registration form.
+2026-12-17 18:11:23.717 [main] INFO  TC1_Registration - Validating the confirmation message...
+2026-12-17 18:11:23.876 [main] INFO  TC1_Registration - Account registration successful. Confirmation message validated.
+2026-12-17 18:11:23.888 [main] INFO  TC1_Registration - ========== Starting Teardown ==========
+2026-12-17 18:11:25.222 [main] INFO  TC1_Registration - WebDriver closed successfully.
+2026-12-17 18:11:25.222 [main] INFO  TC1_Registration - WebDriver removed from ThreadLocal.
+2026-12-17 18:11:25.222 [main] INFO  TC1_Registration - ========== Teardown Completed ==========
+2026-12-17 18:11:25.224 [main] INFO  TC_2Login - ========== Starting Test Setup ==========
+2026-12-17 18:11:25.224 [main] INFO  TC_2Login - Operating System: windows
+2026-12-17 18:11:25.224 [main] INFO  TC_2Login - Browser: edge
+2026-12-17 18:11:25.225 [main] INFO  TC_2Login - Execution Environment: local
+2026-12-17 18:11:25.225 [main] INFO  TC_2Login - Launching Edge browser
+2026-12-17 18:11:28.855 [main] INFO  TC_2Login - WebDriver initialized successfully: edge
+2026-12-17 18:11:28.855 [main] INFO  TC_2Login - ========== Setup Completed ==========
+2026-12-17 18:11:29.840 [main] INFO  TC_2Login - Navigated to application URL: https://tutorialsninja.com/demo/
+2026-12-17 18:11:31.735 [main] INFO  TC_2Login - Navigated to application URLhttps://tutorialsninja.com/demo/
+2026-12-17 18:11:32.622 [main] INFO  TC_2Login - Entering user login credentials...
+2026-12-17 18:11:33.224 [main] INFO  TC_2Login - Entered email: zubair_mirza_us2@yahoo.com
+2026-12-17 18:11:33.698 [main] INFO  TC_2Login - Entered password.
+2026-12-17 18:11:35.548 [main] INFO  TC_2Login - Clicked on the 'Login' button.
+2026-12-17 18:11:35.551 [main] INFO  TC_2Login - Verifying if the 'My Account' page is displayed...
+2026-12-17 18:11:35.656 [main] INFO  TC_2Login - Login successful. 'My Account' page is displayed.
+2026-12-17 18:11:35.667 [main] INFO  TC_2Login - ========== Starting Teardown ==========
+2026-12-17 18:11:36.958 [main] INFO  TC_2Login - WebDriver closed successfully.
+2026-12-17 18:11:36.959 [main] INFO  TC_2Login - WebDriver removed from ThreadLocal.
+2026-12-17 18:11:36.959 [main] INFO  TC_2Login - ========== Teardown Completed ==========

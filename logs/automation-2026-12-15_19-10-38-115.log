@@ -1,0 +1,28 @@
+2026-12-15 19:10:41.073 [main] INFO  Utils - [TestNG] Running:
+  C:\Automation\workspace-fresh\Opencart_V123\localtests.xml
+
+2026-12-15 19:10:41.906 [main] INFO  TC1_Registration - ========== Starting Test Setup ==========
+2026-12-15 19:10:41.908 [main] INFO  TC1_Registration - Operating System: windows
+2026-12-15 19:10:41.908 [main] INFO  TC1_Registration - Browser: chrome
+2026-12-15 19:10:41.909 [main] INFO  TC1_Registration - Execution Environment: local
+2026-12-15 19:10:41.910 [main] INFO  TC1_Registration - Launching Chrome browser
+2026-12-15 19:10:47.779 [main] INFO  TC1_Registration - WebDriver initialized successfully: chrome
+2026-12-15 19:10:47.780 [main] INFO  TC1_Registration - ========== Setup Completed ==========
+2026-12-15 19:10:48.670 [main] INFO  TC1_Registration - Starting test: testUserRegistration
+2026-12-15 19:10:52.782 [main] INFO  TC1_Registration - Navigated to application URL: http://localhost/opencart/upload/
+2026-12-15 19:10:54.196 [main] INFO  TC1_Registration - Clicked on 'My Account' link
+2026-12-15 19:10:56.983 [main] INFO  TC1_Registration - Clicked on Register link, navigated to Registration page.
+2026-12-15 19:10:56.983 [main] INFO  TC1_Registration - Filling in registration details.
+2026-12-15 19:10:57.463 [main] INFO  TC1_Registration - First Name set successfully...
+2026-12-15 19:10:58.139 [main] INFO  TC1_Registration - Last Name set successfully...
+2026-12-15 19:10:58.600 [main] INFO  TC1_Registration - Email entered:rnRsPXYuWB@gmail.com
+2026-12-15 19:10:59.380 [main] INFO  TC1_Registration - Entered phone number:7533218422
+2026-12-15 19:11:01.043 [main] INFO  TC1_Registration - Entered password and confirmed password successfully.
+2026-12-15 19:11:01.991 [main] INFO  TC1_Registration - Agreed to Privacy Policy.
+2026-12-15 19:11:08.395 [main] INFO  TC1_Registration - Clicked 'Continue' to submit the registration form.
+2026-12-15 19:11:08.396 [main] INFO  TC1_Registration - Validating the confirmation message...
+2026-12-15 19:11:08.575 [main] INFO  TC1_Registration - Account registration successful. Confirmation message validated.
+2026-12-15 19:11:08.965 [main] INFO  TC1_Registration - ========== Starting Teardown ==========
+2026-12-15 19:11:10.620 [main] INFO  TC1_Registration - WebDriver closed successfully.
+2026-12-15 19:11:10.622 [main] INFO  TC1_Registration - WebDriver removed from ThreadLocal.
+2026-12-15 19:11:10.623 [main] INFO  TC1_Registration - ========== Teardown Completed ==========

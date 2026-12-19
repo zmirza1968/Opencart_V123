@@ -1,0 +1,47 @@
+2026-12-18 14:51:15.883 [main] INFO  Utils - [TestNG] Running:
+  C:\Automation\workspace-fresh\Opencart_V123\localtests.xml
+
+2026-12-18 14:51:16.464 [TestNG-tests-1] INFO  TC1_Registration - ========== Starting Test Setup ==========
+2026-12-18 14:51:16.464 [TestNG-tests-1] INFO  TC1_Registration - Operating System: windows
+2026-12-18 14:51:16.464 [TestNG-tests-1] INFO  TC1_Registration - Browser: chrome
+2026-12-18 14:51:16.466 [TestNG-tests-1] INFO  TC1_Registration - Execution Environment: local
+2026-12-18 14:51:16.466 [TestNG-tests-1] INFO  TC1_Registration - Launching Chrome browser
+2026-12-18 14:51:22.007 [TestNG-tests-1] INFO  TC1_Registration - WebDriver initialized successfully: chrome
+2026-12-18 14:51:22.007 [TestNG-tests-1] INFO  TC1_Registration - ========== Setup Completed ==========
+2026-12-18 14:51:22.391 [TestNG-tests-1] INFO  TC1_Registration - Starting test: testUserRegistration
+2026-12-18 14:51:25.255 [TestNG-tests-1] INFO  TC1_Registration - Navigated to application URL: https://tutorialsninja.com/demo/
+2026-12-18 14:51:25.530 [TestNG-tests-1] INFO  TC1_Registration - Clicked on 'My Account' link
+2026-12-18 14:51:26.870 [TestNG-tests-1] INFO  TC1_Registration - Clicked on Register link, navigated to Registration page.
+2026-12-18 14:51:26.870 [TestNG-tests-1] INFO  TC1_Registration - Filling in registration details.
+2026-12-18 14:51:27.095 [TestNG-tests-1] INFO  TC1_Registration - First Name set successfully...
+2026-12-18 14:51:27.304 [TestNG-tests-1] INFO  TC1_Registration - Last Name set successfully...
+2026-12-18 14:51:27.478 [TestNG-tests-1] INFO  TC1_Registration - Email entered:PXghLfZmWR@gmail.com
+2026-12-18 14:51:27.663 [TestNG-tests-1] INFO  TC1_Registration - Entered phone number:6050456253
+2026-12-18 14:51:27.935 [TestNG-tests-1] INFO  TC1_Registration - Entered password and confirmed password successfully.
+2026-12-18 14:51:28.115 [TestNG-tests-1] INFO  TC1_Registration - Agreed to Privacy Policy.
+2026-12-18 14:51:31.258 [TestNG-tests-1] INFO  TC1_Registration - Clicked 'Continue' to submit the registration form.
+2026-12-18 14:51:31.259 [TestNG-tests-1] INFO  TC1_Registration - Validating the confirmation message...
+2026-12-18 14:51:31.400 [TestNG-tests-1] INFO  TC1_Registration - Account registration successful. Confirmation message validated.
+2026-12-18 14:51:31.671 [TestNG-tests-1] INFO  TC1_Registration - ========== Starting Teardown ==========
+2026-12-18 14:51:33.079 [TestNG-tests-1] INFO  TC1_Registration - WebDriver closed successfully.
+2026-12-18 14:51:33.079 [TestNG-tests-1] INFO  TC1_Registration - WebDriver removed from ThreadLocal.
+2026-12-18 14:51:33.079 [TestNG-tests-1] INFO  TC1_Registration - ========== Teardown Completed ==========
+2026-12-18 14:51:33.086 [TestNG-tests-1] INFO  TC_2Login - ========== Starting Test Setup ==========
+2026-12-18 14:51:33.087 [TestNG-tests-1] INFO  TC_2Login - Operating System: windows
+2026-12-18 14:51:33.087 [TestNG-tests-1] INFO  TC_2Login - Browser: chrome
+2026-12-18 14:51:33.089 [TestNG-tests-1] INFO  TC_2Login - Execution Environment: local
+2026-12-18 14:51:33.089 [TestNG-tests-1] INFO  TC_2Login - Launching Chrome browser
+2026-12-18 14:51:37.001 [TestNG-tests-1] INFO  TC_2Login - WebDriver initialized successfully: chrome
+2026-12-18 14:51:37.001 [TestNG-tests-1] INFO  TC_2Login - ========== Setup Completed ==========
+2026-12-18 14:51:39.556 [TestNG-tests-1] INFO  TC_2Login - Navigated to application URL: https://tutorialsninja.com/demo/
+2026-12-18 14:51:40.335 [TestNG-tests-1] INFO  TC_2Login - Navigated to application URLhttps://tutorialsninja.com/demo/
+2026-12-18 14:51:41.701 [TestNG-tests-1] INFO  TC_2Login - Entering user login credentials...
+2026-12-18 14:51:42.687 [TestNG-tests-1] INFO  TC_2Login - Entered email: zubair_mirza_us2@yahoo.com
+2026-12-18 14:51:43.100 [TestNG-tests-1] INFO  TC_2Login - Entered password.
+2026-12-18 14:51:45.854 [TestNG-tests-1] INFO  TC_2Login - Clicked on the 'Login' button.
+2026-12-18 14:51:45.857 [TestNG-tests-1] INFO  TC_2Login - Verifying if the 'My Account' page is displayed...
+2026-12-18 14:51:45.970 [TestNG-tests-1] INFO  TC_2Login - Login successful. 'My Account' page is displayed.
+2026-12-18 14:51:45.991 [TestNG-tests-1] INFO  TC_2Login - ========== Starting Teardown ==========
+2026-12-18 14:51:46.786 [TestNG-tests-1] INFO  TC_2Login - WebDriver closed successfully.
+2026-12-18 14:51:46.787 [TestNG-tests-1] INFO  TC_2Login - WebDriver removed from ThreadLocal.
+2026-12-18 14:51:46.787 [TestNG-tests-1] INFO  TC_2Login - ========== Teardown Completed ==========

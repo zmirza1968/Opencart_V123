@@ -1,0 +1,86 @@
+2026-12-16 12:55:41.877 [main] INFO  Utils - [TestNG] Running:
+  C:\Automation\workspace-fresh\Opencart_V123\localtests.xml
+
+2026-12-16 12:55:42.400 [main] INFO  TC2_Loginddt - ========== Starting Test Setup ==========
+2026-12-16 12:55:42.400 [main] INFO  TC2_Loginddt - Operating System: windows
+2026-12-16 12:55:42.401 [main] INFO  TC2_Loginddt - Browser: chrome
+2026-12-16 12:55:42.402 [main] INFO  TC2_Loginddt - Execution Environment: local
+2026-12-16 12:55:42.402 [main] INFO  TC2_Loginddt - Launching Chrome browser
+2026-12-16 12:55:46.699 [main] INFO  TC2_Loginddt - WebDriver initialized successfully: chrome
+2026-12-16 12:55:46.700 [main] INFO  TC2_Loginddt - ========== Setup Completed ==========
+2026-12-16 12:55:50.477 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:55:52.856 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:55:53.416 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:55:53.998 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:56:14.049 [main] ERROR TC2_Loginddt - Login failed with valid credentials
+2026-12-16 12:56:14.065 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:56:15.170 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:56:16.307 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:56:17.084 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:56:19.683 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:56:39.797 [main] INFO  TC2_Loginddt - Login failed as expected
+2026-12-16 12:56:39.800 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:56:39.839 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:56:40.807 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:56:41.552 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:56:43.344 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:57:03.505 [main] ERROR TC2_Loginddt - Invalid expected result in Excel
+2026-12-16 12:57:03.506 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:57:03.639 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:57:04.203 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:57:04.726 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:57:06.889 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:57:09.482 [main] INFO  TC2_Loginddt - Login successful as expected
+2026-12-16 12:57:09.483 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:57:09.506 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:57:10.120 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:57:10.712 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:57:11.169 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:57:31.233 [main] ERROR TC2_Loginddt - Invalid expected result in Excel
+2026-12-16 12:57:31.234 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:57:31.369 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:57:32.022 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:57:32.578 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:57:33.086 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:57:53.166 [main] ERROR TC2_Loginddt - Invalid expected result in Excel
+2026-12-16 12:57:53.166 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:57:53.317 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:57:53.931 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:57:54.474 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:57:56.505 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:58:16.571 [main] INFO  TC2_Loginddt - Login failed as expected
+2026-12-16 12:58:16.572 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:58:16.588 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:58:17.178 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:58:17.707 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:58:18.683 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:58:38.786 [main] ERROR TC2_Loginddt - Invalid expected result in Excel
+2026-12-16 12:58:38.787 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:58:39.320 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:58:39.988 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:58:40.540 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:58:41.043 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:59:01.547 [main] ERROR TC2_Loginddt - Invalid expected result in Excel
+2026-12-16 12:59:01.548 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:59:01.662 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:59:02.206 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:59:02.767 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:59:03.236 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:59:23.318 [main] ERROR TC2_Loginddt - Invalid expected result in Excel
+2026-12-16 12:59:23.318 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:59:23.460 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:59:23.997 [main] INFO  TC2_Loginddt - Clicked on My Account link
+2026-12-16 12:59:24.516 [main] INFO  TC2_Loginddt - Clicked on Login link
+2026-12-16 12:59:25.091 [main] INFO  TC2_Loginddt - Login credentials submitted
+2026-12-16 12:59:35.056 [main] INFO  TC2_Loginddt - Login failed as expected
+2026-12-16 12:59:35.056 [main] INFO  TC2_Loginddt - ***** Finished TC2_Loginddt *****
+2026-12-16 12:59:35.083 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:59:35.281 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:59:35.304 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:59:35.329 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:59:35.354 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:59:35.373 [main] INFO  TC2_Loginddt - ***** Starting TC2_Loginddt *****
+2026-12-16 12:59:35.397 [main] INFO  TC2_Loginddt - ========== Starting Teardown ==========
+2026-12-16 12:59:35.443 [main] INFO  TC2_Loginddt - WebDriver closed successfully.
+2026-12-16 12:59:35.444 [main] INFO  TC2_Loginddt - WebDriver removed from ThreadLocal.
+2026-12-16 12:59:35.444 [main] INFO  TC2_Loginddt - ========== Teardown Completed ==========
