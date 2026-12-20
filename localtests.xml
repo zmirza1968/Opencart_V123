@@ -24,13 +24,14 @@
         <parameter name="browser" value="chrome" />
 
         <classes>
-            <class name="testcases.TC1_Registration" />
-            <class name="testcases.TC_2Login" />
-            <!--class name="testcases.TC3_Logout" />-->
-            <!--class name="testcases.TC4_SearchProduct" />-->
-            <!--class name="testcases.TC5_AddToCart" />-->
+            <!-- <class name="testcases.TC1_Registration" /> -->
+            <!-- <class name="testcases.TC_2Login" /> -->
+            <!-- <class name="testcases.TC3_Logout" /> -->
+            <!-- <class name="testcases.TC4_SearchProduct" /> -->
+            <!-- <class name="testcases.TC5_AddToCart" /> -->
 
-            <!-- <class name="testcases.TC6_EndToEndTest" /> -->
+            <class name="testcases.TC6_EndToEndTest" />
+
             <!-- <class name="testcases.TC7_ProductCompare" /> -->
             <!-- <class name="testcases.TC2_Loginddt" /> -->
         </classes>
@@ -44,15 +45,15 @@
         <parameter name="browser" value="edge" />
 
         <classes>
-            <class name="testcases.TC1_Registration" />
-            <class name="testcases.TC_2Login" />
-            <!--class name="testcases.TC3_Logout" />-->
-            <!--class name="testcases.TC4_SearchProduct" />-->
-            <!--class name="testcases.TC5_AddToCart" />-->
+            <!-- <class name="testcases.TC1_Registration" /> -->
+            <!-- <class name="testcases.TC_2Login" /> -->
+            <!-- <class name="testcases.TC3_Logout" /> -->
+            <!-- <class name="testcases.TC4_SearchProduct" /> -->
+            <!-- <class name="testcases.TC5_AddToCart" /> -->
+
+            <class name="testcases.TC6_EndToEndTest" />
         </classes>
 
     </test>
-
-  
 
 </suite>

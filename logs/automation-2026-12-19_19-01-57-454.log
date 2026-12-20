@@ -1,0 +1,25 @@
+2026-12-19 19:01:58.548 [main] INFO  Utils - [TestNG] Running:
+  C:\Automation\workspace-fresh\Opencart_V123\localtests.xml
+
+2026-12-19 19:01:59.020 [TestNG-tests-1] INFO  TC6_EndToEndTest - ========== Starting Test Setup ==========
+2026-12-19 19:01:59.020 [TestNG-tests-1] INFO  TC6_EndToEndTest - Operating System: windows
+2026-12-19 19:01:59.021 [TestNG-tests-1] INFO  TC6_EndToEndTest - Browser: chrome
+2026-12-19 19:01:59.022 [TestNG-tests-1] INFO  TC6_EndToEndTest - Execution Environment: local
+2026-12-19 19:01:59.023 [TestNG-tests-1] INFO  TC6_EndToEndTest - Launching Chrome browser
+2026-12-19 19:02:03.146 [TestNG-tests-1] INFO  TC6_EndToEndTest - WebDriver initialized successfully: chrome
+2026-12-19 19:02:03.149 [TestNG-tests-1] INFO  TC6_EndToEndTest - ========== Setup Completed ==========
+2026-12-19 19:02:12.486 [TestNG-tests-1] INFO  TC6_EndToEndTest - Navigated to application URL: http://localhost/opencart/upload/
+2026-12-19 19:02:19.851 [TestNG-tests-1] INFO  TC6_EndToEndTest - Registration Confirmation: Your Account Has Been Created!
+2026-12-19 19:02:22.726 [TestNG-tests-1] INFO  TC6_EndToEndTest - Clicking 'Continue' button to return to the Home Page...
+2026-12-19 19:02:24.721 [TestNG-tests-1] INFO  TC6_EndToEndTest - Verifying if Home Page is displayed after logout...
+2026-12-19 19:02:24.754 [TestNG-tests-1] INFO  TC6_EndToEndTest - Logout successful, navigated to Home Page.
+2026-12-19 19:02:24.754 [TestNG-tests-1] INFO  TC6_EndToEndTest - Logging into the application with email: qAikwveAhD@gmail.com
+2026-12-19 19:02:29.807 [TestNG-tests-1] INFO  TC6_EndToEndTest - Is My Account page displayed? true
+2026-12-19 19:02:29.976 [TestNG-tests-1] INFO  TC6_EndToEndTest - Searching and adding product to the cart...
+2026-12-19 19:02:47.994 [TestNG-tests-1] INFO  TC6_EndToEndTest - Product added to cart: true
+2026-12-19 19:02:48.100 [TestNG-tests-1] INFO  TC6_EndToEndTest - Verifying items in the shopping cart...
+2026-12-19 19:02:56.098 [TestNG-tests-1] INFO  TC6_EndToEndTest - Total price in shopping cart: $1,204.00
+2026-12-19 19:02:56.646 [TestNG-tests-1] INFO  TC6_EndToEndTest - ========== Starting Teardown ==========
+2026-12-19 19:02:58.011 [TestNG-tests-1] INFO  TC6_EndToEndTest - WebDriver closed successfully.
+2026-12-19 19:02:58.012 [TestNG-tests-1] INFO  TC6_EndToEndTest - WebDriver removed from ThreadLocal.
+2026-12-19 19:02:58.012 [TestNG-tests-1] INFO  TC6_EndToEndTest - ========== Teardown Completed ==========

@@ -19,7 +19,7 @@ import pageobjects.*;
 public class TC6_EndToEndTest extends BaseClass {
 	
 	 // Test method for executing end-to-end user flow
-    @Test(groups = {"Master"})
+    @Test(groups = {"master"})
     public void executeEndToEndTest() throws InterruptedException {
         // Initialize SoftAssert for non-blocking assertions
         SoftAssert softAssert = new SoftAssert();
